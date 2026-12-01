@@ -4,8 +4,13 @@
   "version": "v3.0.0",
   "commit_sha": "792b061950558f07fd3f2de9a194ddc4441f8ddf",
   "url": "https://github.com/hashicorp-contrib/setup-packer",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/hashicorp-contrib/setup-packer/v3.0.0/sha256-02cd5c244118e6256e94561a9e6c1f8a716972fc5a3acdfcf3ae37b25039042f.tar.gz",
+    "sha256": "02cd5c244118e6256e94561a9e6c1f8a716972fc5a3acdfcf3ae37b25039042f",
+    "size_bytes": 292215
+  }
 }
